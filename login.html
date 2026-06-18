@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Router Management Interface - Sign In</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f4f4f4; text-align: center; padding-top: 100px; }
+        .login-box { width: 320px; margin: 0 auto; background: #fff; padding: 20px; border: 1px solid #ccc; box-shadow: 2px 2px 5px rgba(0,0,0,0.1); }
+        input[type="text"], input[type="password"] { width: 90%; padding: 10px; margin: 10px 0; }
+        input[type="submit"] { background: #007bff; color: white; border: none; padding: 10px 20px; cursor: pointer; width: 96%; }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h2>Gateway Login</h2>
+        <form action="/login" method="POST">
+            <input type="text" placeholder="Username" name="user" required><br>
+            <input type="password" placeholder="Password" name="pass" required><br>
+            <input type="submit" value="Connect">
+        </form>
+    </div>
+</body>
+</html>
